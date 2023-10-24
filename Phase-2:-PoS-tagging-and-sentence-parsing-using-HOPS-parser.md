@@ -1,4 +1,4 @@
-### [Script 2_parsing.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/1_segTok_macos.py)
+[Script 2_parsing.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/1_segTok_macos.py)
 
 For Phase 2, you will need to have [HOPS parser](https://github.com/hopsparser/hopsparser) installed on your computer and download the model developed for Old French using the [SRCMF corpus](https://universal.grew.fr/?corpus=UD_Old_French-SRCMF@2.12) or another model.
 
