@@ -26,8 +26,7 @@ Figure 3: Phase 1 interface.
 
 We recommend that the tokenisation and sentence segmentation be checked as much as possible at this stage. For example, you may spot errors in tokenisation or decide to make certain word divisions more uniform as you are working through your file, e.g. you may have the word “bonheur” spelled as two words and as one word in your text and may want to make sure that they are lemmatised and treated in the same way:
 
-<w n="3">bonheur</w>
-<w n="3"><choice><sic>bon heur</sic><corr>bonheur</corr></choice></w>
+![bonheur](https://github.com/RZiane/HT_CRISCO/blob/main/img/bonheur.PNG)
 
 There will, however, be a possibility to amend tokenisation and sentence segmentation during manual verification after each Phase of the Workflow.
 
