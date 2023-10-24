@@ -1,4 +1,4 @@
-### [4_convTagsets.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/4_convTagsets.py)
+[4_convTagsets.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/4_convTagsets.py)
 
 This scripts adds attributes for UPenn and Presto PoS tagsets (uppos and udpos) to offer a more refined analysis. 
 
