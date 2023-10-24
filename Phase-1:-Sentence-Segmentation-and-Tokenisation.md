@@ -1,4 +1,4 @@
-### [Script 1_segTok.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/1_segTok.py)
+[Script 1_segTok.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/1_segTok.py)
 
 This script converts a TXT file into XML, while structuring it into divisions (books, chapters and sections) and segmenting it into sentences and tokens.
 
