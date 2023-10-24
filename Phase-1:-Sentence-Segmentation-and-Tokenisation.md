@@ -30,7 +30,7 @@ Please note that sentence segmentation is key to the parsing and tagging operati
 Please note that the content of the head elements will not be tokenised and will be taken out of the syntactic analysis/lemmatisation further down the line in the Workflow.
 
 _Figure 3: Phase 1 interface._
-![Phase1-interface](Figure 2: XML output file (Phase 1))
+![Phase1-interface](https://github.com/RZiane/HT_CRISCO/blob/main/img/Phase1_interface.png)
 
 We recommend that the tokenisation and sentence segmentation be checked as much as possible at this stage. For example, you may spot errors in tokenisation or decide to make certain word divisions more uniform as you are working through your file, e.g. you may have the word “bonheur” spelled as two words and as one word in your text and may want to make sure that they are lemmatised and treated in the same way:
 
