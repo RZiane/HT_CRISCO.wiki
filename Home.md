@@ -1,1 +1,1 @@
-Welcome to the HT_CRISCO wiki!
+This is the wiki of the [HT_CRISCO project](https://github.com/RZiane/HT_CRISCO/tree/main) describing the different stages of the syntaxtic annotation workflow developed as part of the [High-Tech project](https://www.unicaen.fr/projet_de_recherche/high-tech/) at the University of Caen, France. 
