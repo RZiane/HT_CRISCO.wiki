@@ -5,6 +5,7 @@ Input file: TXT file containing the digitised text you would like to enrich with
 Headers can be placed between the opening and closing <head> tags, in a separate paragraph.
 
 Any editorial interventions may be indicated by the XML-TEI correction sequence (these tags will be taken into account during conversion to XML):
+
 <choice><sic>a</sic><corr>à</corr></choice>
 
 Paragraphs can be indicated by two line breaks (the script will automatically create a <p> element).
