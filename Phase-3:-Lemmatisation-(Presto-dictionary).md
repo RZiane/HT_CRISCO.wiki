@@ -12,7 +12,7 @@ The script matches the form and the UD PoS of each token with the form, PoS and 
 
 ![](https://github.com/RZiane/HT_CRISCO/blob/main/img/lemmatisation.PNG)
 
-Figure 1: Potential lemmatisation problems
+_Figure 1: Potential lemmatisation problems_
 
 It is essential to resolve ambiguities and supply missing lemmata manually in order to progress with the Workflow. This stage of the correction often permits to spot further errors in transcription and/or UD PoS annotation of the text that may have been missed during verification after Phases 1 and 2. 
 
