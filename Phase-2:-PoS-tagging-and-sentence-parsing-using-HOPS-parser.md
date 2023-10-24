@@ -13,4 +13,4 @@ Running 2_parsing.py will open an interface that will ask you upload the input f
 
 _Figure 1: Interface for Phase 2 (Parsing and tagging)._
 
-From the output XML file, you can produce a table of PoS tags and forms encountered in the file using the script make_table_from_XML-Copy2.ipynb from the “tools” folder. The table can facilitate the checking and correction of the PoS annotation. At this stage we suggest that only the PoS tags (attribute udpos) be checked as the tokenisation and sentence segmentation may change over the course of the work through the workflow.
+From the output XML file, you can produce a table of PoS tags and forms encountered in the file using the script make_table_from_XML-Copy2.ipynb from the [tools](https://github.com/RZiane/HT_CRISCO/tree/main/workflow_HT/tools) folder. The table can facilitate the checking and correction of the PoS annotation. At this stage we suggest that only the PoS tags (attribute udpos) be checked as the tokenisation and sentence segmentation may change over the course of the work through the workflow.
