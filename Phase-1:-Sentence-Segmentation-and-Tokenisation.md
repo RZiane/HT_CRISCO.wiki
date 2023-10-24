@@ -6,7 +6,7 @@ Headers can be placed between the opening and closing <head> tags, in a separate
 
 Any editorial interventions may be indicated by the XML-TEI correction sequence (these tags will be taken into account during conversion to XML):
 
-
+![choice](https://github.com/RZiane/HT_CRISCO/blob/main/img/choice.PNG)
 
 
 Paragraphs can be indicated by two line breaks (the script will automatically create a <p> element).
