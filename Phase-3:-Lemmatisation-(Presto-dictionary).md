@@ -1,4 +1,4 @@
-### [Script 3_lemma.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/3_lemma.py)
+[Script 3_lemma.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/3_lemma.py)
 
 This script uses Presto dictionary (or another dictionary file structured in the same way) to lemmatise the UD tagged XML file produced at the end of Phase 2.
 
