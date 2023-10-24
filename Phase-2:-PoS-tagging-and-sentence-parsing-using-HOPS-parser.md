@@ -9,7 +9,7 @@ HOPS parses and tags files in [CONLLU](https://universaldependencies.org/format.
 
 Running 2_parsing.py will open an interface that will ask you upload the input file, indicate the name and location for the output file, load the model you wish to use (the Workflow was developed for [UD_Old_French-SRCMF@2.12](mailto:UD_Old_French-SRCMF@2.12) and whether and where you wish to save the temporary files (see figure 1).
 
-![Phase2-interface](https://github.com/RZiane/HT_CRISCO/blob/main/img/Phase2_interface.png)
+
 Figure 1: Interface for Phase 2 (Parsing and tagging).
 
 From the output XML file, you can produce a table of PoS tags and forms encountered in the file using the script make_table_from_XML-Copy2.ipynb from the “tools” folder. The table can facilitate the checking and correction of the PoS annotation. At this stage we suggest that only the PoS tags (attribute udpos) be checked as the tokenisation and sentence segmentation may change over the course of the work through the workflow.
