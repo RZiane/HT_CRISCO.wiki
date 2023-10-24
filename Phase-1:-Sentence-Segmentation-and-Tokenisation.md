@@ -9,3 +9,4 @@ Any editorial interventions may be indicated by the XML-TEI correction sequence 
 
 Paragraphs can be indicated by two line breaks (the script will automatically create a <p> element).
 If you would like to indicate original pagination in the TXT file, you can do so by placing the page/folio number between two sets of four hash signs (the pagination will not, however, be preserved in the XML file). If the paragraph continues on the new page, the text should be separated from the line number by two line breaks; if, however, a new paragraph starts, three line breaks should be used. See figures 1 and 2.
+
