@@ -29,8 +29,9 @@ Running 1_segTok.py will open an interface that will ask you to upload the input
 Please note that sentence segmentation is key to the parsing and tagging operations using HOPS parser in Phase 2. The parser uses the token as the minimal unit of analysis and the sentence as the maximum unit. It is best, as far as possible, to segment the text into as short sentences as possible.
 Please note that the content of the head elements will not be tokenised and will be taken out of the syntactic analysis/lemmatisation further down the line in the Workflow.
 
-_Figure 3: Phase 1 interface._
 ![Phase1-interface](https://github.com/RZiane/HT_CRISCO/blob/main/img/Phase1_interface.png)
+
+_Figure 3: Phase 1 interface._
 
 We recommend that the tokenisation and sentence segmentation be checked as much as possible at this stage. For example, you may spot errors in tokenisation or decide to make certain word divisions more uniform as you are working through your file, e.g. you may have the word “bonheur” spelled as two words and as one word in your text and may want to make sure that they are lemmatised and treated in the same way:
 
