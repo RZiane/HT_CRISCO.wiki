@@ -15,7 +15,8 @@ If you would like to indicate original pagination in the TXT file, you can do so
 ![txt-input](https://github.com/RZiane/HT_CRISCO/blob/main/img/TXT-input.png)
 Figure 1: Example of paginated input text
 
-[https://github.com/RZiane/HT_CRISCO/blob/main/img/XML-output.png](xml-output)
+
+![xml-output](https://github.com/RZiane/HT_CRISCO/blob/main/img/XML-output.png)
 Figure 2: XML output file (Phase 1)
 
 Running 1_segTok.py will open an interface that will ask you to upload the input file, indicate the name and path for the output file and also indicate strong punctuation for sentence segmentation (see figure 3). It will further provide options for identifying sentences that are too long and may need to be segmented manually during verification.
@@ -24,7 +25,7 @@ Please note that sentence segmentation is key to the parsing and tagging operati
 Please note that the content of the <head> elements will not be tokenised and will be taken out of the syntactic analysis/lemmatisation further down the line in the Workflow.
 
 Figure 3: Phase 1 interface.
-[https://github.com/RZiane/HT_CRISCO/blob/main/img/Phase1_interface.png](phase1)
+![Phase1-interface](Figure 2: XML output file (Phase 1))
 
 We recommend that the tokenisation and sentence segmentation be checked as much as possible at this stage. For example, you may spot errors in tokenisation or decide to make certain word divisions more uniform as you are working through your file, e.g. you may have the word “bonheur” spelled as two words and as one word in your text and may want to make sure that they are lemmatised and treated in the same way:
 
