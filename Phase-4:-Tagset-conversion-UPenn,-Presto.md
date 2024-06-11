@@ -1,4 +1,4 @@
-[4_convTagsets.py](https://github.com/RZiane/HT_CRISCO/blob/main/workflow_HT/4_convTagsets.py)
+[4_convTagsets.py](https://github.com/Corpus-Diachroniques-CRISCO/HT-CRISCO/blob/main/workflow_HT/4_convTagsets.py)
 
 This scripts adds attributes for UPenn and Presto PoS tagsets (uppos and udpos) to offer a more refined analysis. 
 
@@ -7,7 +7,7 @@ Requirements: Dictionary ([original](https://unicloud.unicaen.fr/index.php/s/NSk
 Running the script will open an interface that will ask you to upload the input file, the dictionary and the conversion table and to indicate the name and the location of the output file.
 For some PoS (such as verbs, pronouns, determiners) the script refers to the dictionary; some PoS (nouns, adverbs, prepositions) are converted automatically. If several options are available and disambiguation (see below) was not possible, the options are listed in the attribute separated by three slashes (///). If the conversion  was not possible, an underscore will be added to the value of the PoS attribute (see figure 1).
 
-![](https://github.com/RZiane/HT_CRISCO/blob/main/img/tagset-conversion.PNG)
+![](https://github.com/Corpus-Diachroniques-CRISCO/HT-CRISCO/blob/main/img/tagset-conversion.PNG)
 
 _Figure 1: Potential problems during tagset conversion_
 
